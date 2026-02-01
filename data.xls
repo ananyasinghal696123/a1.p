@@ -1,0 +1,21 @@
+Patient ID,Name,Age,Height,Weight,Diagnosis,Sugar Levels
+101,A,65,160,76,Hypertension,120
+102,B,50,175,83,Asthma,115
+103,C,55,168,72,Diabetes,110
+104,D,60,183,64,Hypertension,132
+105,E,47,174,70,Asthma,125
+106,F,35,154,59,Diabetes,117
+107,G,27,158,52,Hypertension,109
+108,H,56,162,48,Diabetes,116
+109,I,51,176,60,Asthma,113
+110,J,64,164,68,Hypertension,
+111,K,44,182,57,Asthma,
+112,L,31,172,50,Diabetes,123
+113,M,25,177,62,Hypertension,
+114,N,67,161,73,Asthma,107
+115,O,41,159,65,Diabetes,
+116,P,75,157,47,Hypertension,112
+117,Q,68,183,51,Diabetes,
+118,R,43,162,65,Asthma,118
+119,S,32,171,71,Hypertension,
+120,T,28,170,75,Asthma,121
